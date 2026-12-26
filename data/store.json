@@ -1,0 +1,1914 @@
+{
+  "users": [],
+  "categories": [
+    {
+      "id": "cat-trees",
+      "name": "Christmas Trees",
+      "slug": "christmas-trees",
+      "description": "Lifelike Nordmann firs, slim alpine spruces, and sculptural tabletop evergreens built to last decades.",
+      "image": "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+      "bannerSubtitle": "Evergreen silhouettes crafted with realistic PE tips and hinged brass-finished frames.",
+      "featured": true
+    },
+    {
+      "id": "cat-ornaments",
+      "name": "Ornaments",
+      "slug": "ornaments",
+      "description": "Hand-blown fluted glass baubles, aged brass pinecones, and silk velvet ribbons in heirloom tones.",
+      "image": "/src/assets/images/category_ornaments_1798204106172.jpg",
+      "bannerSubtitle": "Collectible glass, brass, and hand-carved wood trims dressed on velvet ties.",
+      "featured": true
+    },
+    {
+      "id": "cat-lights",
+      "name": "Christmas Lights",
+      "slug": "christmas-lights",
+      "description": "Warm champagne copper micro-LEDs, brushed brass star curtains, and hurricane candle lanterns.",
+      "image": "/src/assets/images/category_lights_1798204106991.jpg",
+      "bannerSubtitle": "Calibrated 2400K warm glow lighting engineered for indoor hearths and garden verandas.",
+      "featured": true
+    },
+    {
+      "id": "cat-decor",
+      "name": "Home Decorations",
+      "slug": "home-decorations",
+      "description": "Evergreen cedar wreaths, aged brass candlesticks, ceramic village houses, and linen runners.",
+      "image": "/src/assets/images/category_home_decor_1798204107609.jpg",
+      "bannerSubtitle": "Quietly festive accents for mantels, entry doors, and candlelit dining tables.",
+      "featured": true
+    },
+    {
+      "id": "cat-gifts",
+      "name": "Gifts",
+      "slug": "gifts",
+      "description": "Linen-wrapped luxury hampers, scented cedarwood candles, merino throws, and keepsake tins.",
+      "image": "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+      "bannerSubtitle": "Thoughtfully boxed holiday presents ready to slip straight beneath the tree.",
+      "featured": true
+    },
+    {
+      "id": "cat-santa",
+      "name": "Santa Collection",
+      "slug": "santa-collection",
+      "description": "Porcelain Father Christmas figurines, embroidered velvet stockings, and hand-stitched linen toy sacks.",
+      "image": "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+      "bannerSubtitle": "Nostalgic Christmas traditions reimagined in porcelain, velvet, and natural linen.",
+      "featured": true
+    },
+    {
+      "id": "cat-accessories",
+      "name": "Festive Accessories",
+      "slug": "festive-accessories",
+      "description": "Woven dark brass tree collars, botanical gift wrap sets, velvet ribbons, and dried citrus garlands.",
+      "image": "/src/assets/images/hero_christmas_living_1798204101729.jpg",
+      "bannerSubtitle": "The finishing details that tie every branch, mantel, and parcel together.",
+      "featured": false
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "name": "Royal Nordmann Fir Tree (7 ft)",
+      "slug": "royal-nordmann-fir-tree-7ft",
+      "category": "christmas-trees",
+      "categoryName": "Christmas Trees",
+      "price": 14999,
+      "discountPrice": 12499,
+      "description": "Our signature full-bodied 7-foot evergreen modeled after Danish Nordmann firs. Crafted with dense molded PE outer tips for lifelike texture, hinged steel branches for effortless assembly in under 15 minutes, and a heavy powder-coated stand.",
+      "images": [
+        "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg"
+      ],
+      "imageFocus": "50% 40%",
+      "stock": 18,
+      "rating": 4.9,
+      "reviewCount": 42,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "7 ft (213 cm)",
+          "_id": "6b2e7d5b0130cb28522bb252"
+        },
+        {
+          "label": "Base Diameter",
+          "value": "54 in (137 cm)",
+          "_id": "6b2e7d5b0130cb28522bb253"
+        },
+        {
+          "label": "Branch Tips",
+          "value": "2,180 mixed PE/PVC tips",
+          "_id": "6b2e7d5b0130cb28522bb254"
+        },
+        {
+          "label": "Assembly",
+          "value": "3 hinged sections, metal stand included",
+          "_id": "6b2e7d5b0130cb28522bb255"
+        },
+        {
+          "label": "Flame Retardant",
+          "value": "Yes — EN 71-2 compliant",
+          "_id": "6b2e7d5b0130cb28522bb256"
+        }
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "giftTags": [
+        "premium"
+      ],
+      "createdAt": "2026-10-02T09:00:00Z"
+    },
+    {
+      "id": "prod-02",
+      "name": "Alpine Spruce Pre-Lit Slim Tree (6 ft)",
+      "slug": "alpine-spruce-pre-lit-slim-tree-6ft",
+      "category": "christmas-trees",
+      "categoryName": "Christmas Trees",
+      "price": 11499,
+      "discountPrice": 9899,
+      "description": "Tailored for urban apartments and bay windows, this slender 6-foot spruce comes pre-strung with 320 warm champagne micro-LEDs along concealed green wire with a foot-pedal dimmer switch.",
+      "images": [
+        "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+        "/src/assets/images/category_lights_1798204106991.jpg"
+      ],
+      "imageFocus": "50% 25%",
+      "stock": 14,
+      "rating": 4.8,
+      "reviewCount": 29,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "6 ft (183 cm)",
+          "_id": "6b2e7d5b0130cb28522bb257"
+        },
+        {
+          "label": "Base Diameter",
+          "value": "36 in (91 cm)",
+          "_id": "6b2e7d5b0130cb28522bb258"
+        },
+        {
+          "label": "Lighting",
+          "value": "320 Warm White LEDs (2400K)",
+          "_id": "6b2e7d5b0130cb28522bb259"
+        },
+        {
+          "label": "Power",
+          "value": "220V Indian plug adapter included",
+          "_id": "6b2e7d5b0130cb28522bb25a"
+        }
+      ],
+      "featured": true,
+      "bestSeller": false,
+      "giftTags": [
+        "premium"
+      ],
+      "createdAt": "2026-10-05T09:00:00Z"
+    },
+    {
+      "id": "prod-03",
+      "name": "Tabletop Frosted Cedar Tree (3 ft)",
+      "slug": "tabletop-frosted-cedar-tree-3ft",
+      "category": "christmas-trees",
+      "categoryName": "Christmas Trees",
+      "price": 3499,
+      "discountPrice": 2799,
+      "description": "A compact, sculptural cedar tree resting in a linen-wrapped weighted pot. Ideal for console tables, studio apartments, or children’s bedrooms yearning for quiet festive cheer.",
+      "images": [
+        "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "50% 60%",
+      "stock": 34,
+      "rating": 4.7,
+      "reviewCount": 51,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "3 ft (91 cm)",
+          "_id": "6b2e7d5b0130cb28522bb25b"
+        },
+        {
+          "label": "Planter Base",
+          "value": "Weighted jute-linen drum",
+          "_id": "6b2e7d5b0130cb28522bb25c"
+        },
+        {
+          "label": "Finish",
+          "value": "Subtle winter frost dusting",
+          "_id": "6b2e7d5b0130cb28522bb25d"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "her",
+        "kids"
+      ],
+      "createdAt": "2026-10-10T09:00:00Z"
+    },
+    {
+      "id": "prod-04",
+      "name": "Highland Pine Full Silhouette Tree (8 ft)",
+      "slug": "highland-pine-full-silhouette-8ft",
+      "category": "christmas-trees",
+      "categoryName": "Christmas Trees",
+      "price": 19999,
+      "discountPrice": 16999,
+      "description": "Designed for grand foyers and double-height living rooms, the Highland Pine pairs sweeping wide branches with rich deep-forest needle gradients capable of supporting heavy glass heirloom ornaments.",
+      "images": [
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg",
+        "/src/assets/images/category_christmas_tree_1798204104843.jpg"
+      ],
+      "imageFocus": "85% 45%",
+      "stock": 4,
+      "rating": 4.9,
+      "reviewCount": 16,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "8 ft (244 cm)",
+          "_id": "6b2e7d5b0130cb28522bb25e"
+        },
+        {
+          "label": "Base Diameter",
+          "value": "62 in (157 cm)",
+          "_id": "6b2e7d5b0130cb28522bb25f"
+        },
+        {
+          "label": "Branch Tips",
+          "value": "3,120 reinforced tips",
+          "_id": "6b2e7d5b0130cb28522bb260"
+        },
+        {
+          "label": "Storage",
+          "value": "Canvas zippered tree bag included",
+          "_id": "6b2e7d5b0130cb28522bb261"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "premium"
+      ],
+      "createdAt": "2026-10-14T09:00:00Z"
+    },
+    {
+      "id": "prod-05",
+      "name": "Scandinavian Birch Branch LED Tree (5 ft)",
+      "slug": "scandinavian-birch-branch-led-tree-5ft",
+      "category": "christmas-trees",
+      "categoryName": "Christmas Trees",
+      "price": 5299,
+      "discountPrice": 4499,
+      "description": "Minimalist hand-wrapped white birch trunk and posable twigs dotted with 144 gentle amber dewdrop LEDs. Doubles effortlessly as year-round architectural corner lighting.",
+      "images": [
+        "/src/assets/images/category_lights_1798204106991.jpg",
+        "/src/assets/images/category_christmas_tree_1798204104843.jpg"
+      ],
+      "imageFocus": "40% 50%",
+      "stock": 11,
+      "rating": 4.6,
+      "reviewCount": 19,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "5 ft (152 cm)",
+          "_id": "6b2e7d5b0130cb28522bb262"
+        },
+        {
+          "label": "LED Count",
+          "value": "144 warm amber LEDs",
+          "_id": "6b2e7d5b0130cb28522bb263"
+        },
+        {
+          "label": "Use",
+          "value": "Indoor and covered balcony",
+          "_id": "6b2e7d5b0130cb28522bb264"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her",
+        "him"
+      ],
+      "createdAt": "2026-10-18T09:00:00Z"
+    },
+    {
+      "id": "prod-06",
+      "name": "Heirloom Fluted Glass Bauble Set (12 pcs)",
+      "slug": "heirloom-fluted-glass-bauble-set",
+      "category": "ornaments",
+      "categoryName": "Ornaments",
+      "price": 2199,
+      "discountPrice": 1799,
+      "description": "Twelve mouth-blown fluted glass baubles finished in matte forest green, deep burgundy crimson, and burnished antique gold. Each sphere carries an aged brass cap and hand-cut silk velvet hanging ribbon.",
+      "images": [
+        "/src/assets/images/category_ornaments_1798204106172.jpg",
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg"
+      ],
+      "imageFocus": "50% 45%",
+      "stock": 46,
+      "rating": 4.9,
+      "reviewCount": 68,
+      "specifications": [
+        {
+          "label": "Quantity",
+          "value": "12 glass ornaments",
+          "_id": "6b2e7d5b0130cb28522bb265"
+        },
+        {
+          "label": "Diameter",
+          "value": "8 cm each",
+          "_id": "6b2e7d5b0130cb28522bb266"
+        },
+        {
+          "label": "Material",
+          "value": "Mouth-blown borosilicate glass, silk ribbon",
+          "_id": "6b2e7d5b0130cb28522bb267"
+        },
+        {
+          "label": "Packaging",
+          "value": "Partitioned keepsake linen storage box",
+          "_id": "6b2e7d5b0130cb28522bb268"
+        }
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "giftTags": [
+        "her",
+        "premium"
+      ],
+      "createdAt": "2026-10-03T10:00:00Z"
+    },
+    {
+      "id": "prod-07",
+      "name": "Burnished Brass Pinecone Ornaments (Set of 6)",
+      "slug": "burnished-brass-pinecone-ornaments",
+      "category": "ornaments",
+      "categoryName": "Ornaments",
+      "price": 1499,
+      "description": "Solid cast-brass miniature pinecones with a subtle antique patina that catches candlelight from across the room. Weighted perfectly to hang straight along dense fir tips.",
+      "images": [
+        "/src/assets/images/category_ornaments_1798204106172.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "65% 68%",
+      "stock": 28,
+      "rating": 4.8,
+      "reviewCount": 31,
+      "specifications": [
+        {
+          "label": "Quantity",
+          "value": "6 ornaments",
+          "_id": "6b2e7d5b0130cb28522bb269"
+        },
+        {
+          "label": "Dimensions",
+          "value": "5.5 cm × 3.5 cm",
+          "_id": "6b2e7d5b0130cb28522bb26a"
+        },
+        {
+          "label": "Material",
+          "value": "Recycled solid brass",
+          "_id": "6b2e7d5b0130cb28522bb26b"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "him"
+      ],
+      "createdAt": "2026-10-08T10:00:00Z"
+    },
+    {
+      "id": "prod-08",
+      "name": "Hand-Painted Velvet Ribbon Baubles (8 pcs)",
+      "slug": "hand-painted-velvet-ribbon-baubles",
+      "category": "ornaments",
+      "categoryName": "Ornaments",
+      "price": 1899,
+      "discountPrice": 1499,
+      "description": "Softly speckled matte glass baubles paired with frayed-edge cotton velvet ties in oxblood red and moss green for an understated heritage Christmas palette.",
+      "images": [
+        "/src/assets/images/category_ornaments_1798204106172.jpg"
+      ],
+      "imageFocus": "25% 50%",
+      "stock": 22,
+      "rating": 4.7,
+      "reviewCount": 24,
+      "specifications": [
+        {
+          "label": "Quantity",
+          "value": "8 baubles",
+          "_id": "6b2e7d5b0130cb28522bb26c"
+        },
+        {
+          "label": "Colours",
+          "value": "4 oxblood crimson, 4 moss green",
+          "_id": "6b2e7d5b0130cb28522bb26d"
+        },
+        {
+          "label": "Finish",
+          "value": "Hand-speckled matte lacquer",
+          "_id": "6b2e7d5b0130cb28522bb26e"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her"
+      ],
+      "createdAt": "2026-10-15T10:00:00Z"
+    },
+    {
+      "id": "prod-09",
+      "name": "Mercury Glass Teardrop Finials (Set of 6)",
+      "slug": "mercury-glass-teardrop-finials",
+      "category": "ornaments",
+      "categoryName": "Ornaments",
+      "price": 1699,
+      "discountPrice": 1349,
+      "description": "Elongated vintage mercury glass teardrops that add vertical grace and soft champagne reflections to evergreen branches and staircase garlands.",
+      "images": [
+        "/src/assets/images/category_ornaments_1798204106172.jpg",
+        "/src/assets/images/category_lights_1798204106991.jpg"
+      ],
+      "imageFocus": "50% 50%",
+      "stock": 19,
+      "rating": 4.8,
+      "reviewCount": 20,
+      "specifications": [
+        {
+          "label": "Quantity",
+          "value": "6 finials",
+          "_id": "6b2e7d5b0130cb28522bb26f"
+        },
+        {
+          "label": "Length",
+          "value": "12 cm each",
+          "_id": "6b2e7d5b0130cb28522bb270"
+        },
+        {
+          "label": "Cord",
+          "value": "Antique gold twisted thread",
+          "_id": "6b2e7d5b0130cb28522bb271"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her"
+      ],
+      "createdAt": "2026-10-22T10:00:00Z"
+    },
+    {
+      "id": "prod-10",
+      "name": "Carved Mango Wood Forest Animals (Set of 5)",
+      "slug": "carved-mango-wood-forest-animals",
+      "category": "ornaments",
+      "categoryName": "Ornaments",
+      "price": 999,
+      "discountPrice": 799,
+      "description": "Artisan-carved sustainably sourced mango wood reindeer, fox, owl, bear, and pine ornaments. Shatterproof and safe for homes with little ones and curious pets.",
+      "images": [
+        "/src/assets/images/category_ornaments_1798204106172.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "80% 55%",
+      "stock": 52,
+      "rating": 4.9,
+      "reviewCount": 47,
+      "specifications": [
+        {
+          "label": "Quantity",
+          "value": "5 wooden figures",
+          "_id": "6b2e7d5b0130cb28522bb272"
+        },
+        {
+          "label": "Origin",
+          "value": "Handcrafted in Saharanpur, India",
+          "_id": "6b2e7d5b0130cb28522bb273"
+        },
+        {
+          "label": "Finish",
+          "value": "Raw beeswax satin oil",
+          "_id": "6b2e7d5b0130cb28522bb274"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "kids",
+        "under-1000"
+      ],
+      "createdAt": "2026-10-25T10:00:00Z"
+    },
+    {
+      "id": "prod-11",
+      "name": "Warm Champagne Copper Micro-LEDs (20m)",
+      "slug": "warm-champagne-copper-micro-leds-20m",
+      "category": "christmas-lights",
+      "categoryName": "Christmas Lights",
+      "price": 1299,
+      "discountPrice": 999,
+      "description": "Two hundred delicate dewdrop LEDs strung on hair-thin bendable copper wire that practically disappears into foliage. Includes an 8-hour auto-off timer and gentle steady-glow mode.",
+      "images": [
+        "/src/assets/images/category_lights_1798204106991.jpg",
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg"
+      ],
+      "imageFocus": "35% 65%",
+      "stock": 64,
+      "rating": 4.8,
+      "reviewCount": 83,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "20 meters (200 LEDs)",
+          "_id": "6b2e7d5b0130cb28522bb275"
+        },
+        {
+          "label": "Color Temperature",
+          "value": "2400K Warm Champagne",
+          "_id": "6b2e7d5b0130cb28522bb276"
+        },
+        {
+          "label": "Power",
+          "value": "USB & Indian wall plug included",
+          "_id": "6b2e7d5b0130cb28522bb277"
+        },
+        {
+          "label": "Protection",
+          "value": "IP44 splash resistant",
+          "_id": "6b2e7d5b0130cb28522bb278"
+        }
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "giftTags": [
+        "under-1000"
+      ],
+      "createdAt": "2026-10-04T11:00:00Z"
+    },
+    {
+      "id": "prod-12",
+      "name": "Brushed Brass Star String Lights (3m)",
+      "slug": "brushed-brass-star-string-lights",
+      "category": "christmas-lights",
+      "categoryName": "Christmas Lights",
+      "price": 1899,
+      "discountPrice": 1499,
+      "description": "Hand-pierced metal star shades washed in antique brushed brass diffuse warm golden starburst patterns along mantels, bookshelves, and canopy beds.",
+      "images": [
+        "/src/assets/images/category_lights_1798204106991.jpg"
+      ],
+      "imageFocus": "70% 45%",
+      "stock": 30,
+      "rating": 4.9,
+      "reviewCount": 38,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "3 meters (12 brass stars)",
+          "_id": "6b2e7d5b0130cb28522bb279"
+        },
+        {
+          "label": "Material",
+          "value": "Antique-washed iron & brass finish",
+          "_id": "6b2e7d5b0130cb28522bb27a"
+        },
+        {
+          "label": "Power",
+          "value": "Mains adapter with inline switch",
+          "_id": "6b2e7d5b0130cb28522bb27b"
+        }
+      ],
+      "featured": true,
+      "bestSeller": false,
+      "giftTags": [
+        "her",
+        "kids"
+      ],
+      "createdAt": "2026-10-09T11:00:00Z"
+    },
+    {
+      "id": "prod-13",
+      "name": "Glass Hurricane Pillar Candle Lantern",
+      "slug": "glass-hurricane-pillar-candle-lantern",
+      "category": "christmas-lights",
+      "categoryName": "Christmas Lights",
+      "price": 2499,
+      "discountPrice": 1999,
+      "description": "Mouth-blown clear cylinder glass resting inside a solid weighted brushed-brass collar. Crafted to shelter beeswax pillar candles from winter drafts on dining tables and verandas.",
+      "images": [
+        "/src/assets/images/category_lights_1798204106991.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "35% 42%",
+      "stock": 17,
+      "rating": 4.8,
+      "reviewCount": 27,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "24 cm",
+          "_id": "6b2e7d5b0130cb28522bb27c"
+        },
+        {
+          "label": "Diameter",
+          "value": "14 cm",
+          "_id": "6b2e7d5b0130cb28522bb27d"
+        },
+        {
+          "label": "Included",
+          "value": "1 unscented ivory pillar candle",
+          "_id": "6b2e7d5b0130cb28522bb27e"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "him",
+        "her"
+      ],
+      "createdAt": "2026-10-12T11:00:00Z"
+    },
+    {
+      "id": "prod-14",
+      "name": "Outdoor Waterproof Icicle Lights (10m)",
+      "slug": "outdoor-waterproof-icicle-lights-10m",
+      "category": "christmas-lights",
+      "categoryName": "Christmas Lights",
+      "price": 2199,
+      "discountPrice": 1749,
+      "description": "Weather-sealed cascading icicle strands rated IP65 for balconies, roof eaves, and courtyard pergolas. Connect up to three lengths end-to-end from one socket.",
+      "images": [
+        "/src/assets/images/category_lights_1798204106991.jpg"
+      ],
+      "imageFocus": "50% 25%",
+      "stock": 25,
+      "rating": 4.6,
+      "reviewCount": 33,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "10 meters (300 LEDs)",
+          "_id": "6b2e7d5b0130cb28522bb27f"
+        },
+        {
+          "label": "Rating",
+          "value": "IP65 outdoor waterproof",
+          "_id": "6b2e7d5b0130cb28522bb280"
+        },
+        {
+          "label": "Wire Colour",
+          "value": "Transparent matte PVC",
+          "_id": "6b2e7d5b0130cb28522bb281"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "him"
+      ],
+      "createdAt": "2026-10-19T11:00:00Z"
+    },
+    {
+      "id": "prod-15",
+      "name": "Beeswax Effect Remote Taper Candles (Set of 4)",
+      "slug": "beeswax-effect-remote-taper-candles",
+      "category": "christmas-lights",
+      "categoryName": "Christmas Lights",
+      "price": 1599,
+      "discountPrice": 1299,
+      "description": "Real hand-dipped wax outer shells paired with a softly flickering 3D LED flame wick. Controlled via a brushed brass-tone remote with 4-hour and 6-hour timers.",
+      "images": [
+        "/src/assets/images/category_home_decor_1798204107609.jpg",
+        "/src/assets/images/category_lights_1798204106991.jpg"
+      ],
+      "imageFocus": "20% 50%",
+      "stock": 3,
+      "rating": 4.9,
+      "reviewCount": 44,
+      "specifications": [
+        {
+          "label": "Quantity",
+          "value": "4 taper candles + remote",
+          "_id": "6b2e7d5b0130cb28522bb282"
+        },
+        {
+          "label": "Height",
+          "value": "25 cm",
+          "_id": "6b2e7d5b0130cb28522bb283"
+        },
+        {
+          "label": "Battery Life",
+          "value": "Approx. 180 hours per set",
+          "_id": "6b2e7d5b0130cb28522bb284"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her"
+      ],
+      "createdAt": "2026-10-28T11:00:00Z"
+    },
+    {
+      "id": "prod-16",
+      "name": "Cedar Wreath with Crimson Velvet Bow (24 in)",
+      "slug": "cedar-wreath-with-velvet-bow",
+      "category": "home-decorations",
+      "categoryName": "Home Decorations",
+      "price": 2899,
+      "discountPrice": 2399,
+      "description": "Our most photographed entrance piece. Layered faux cedar and winter berry sprigs hand-tied on a grapevine ring, finished with a trailing deep crimson silk-velvet ribbon.",
+      "images": [
+        "/src/assets/images/category_home_decor_1798204107609.jpg",
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg"
+      ],
+      "imageFocus": "50% 35%",
+      "stock": 21,
+      "rating": 4.9,
+      "reviewCount": 59,
+      "specifications": [
+        {
+          "label": "Diameter",
+          "value": "24 in (61 cm)",
+          "_id": "6b2e7d5b0130cb28522bb285"
+        },
+        {
+          "label": "Ribbon",
+          "value": "Detachable crimson velvet tie",
+          "_id": "6b2e7d5b0130cb28522bb286"
+        },
+        {
+          "label": "Hanging",
+          "value": "Concealed brass loop included",
+          "_id": "6b2e7d5b0130cb28522bb287"
+        }
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "giftTags": [
+        "her",
+        "premium"
+      ],
+      "createdAt": "2026-10-01T12:00:00Z"
+    },
+    {
+      "id": "prod-17",
+      "name": "Aged Brass Taper Candle Holders (Set of 3)",
+      "slug": "aged-brass-taper-candle-holders",
+      "category": "home-decorations",
+      "categoryName": "Home Decorations",
+      "price": 2299,
+      "discountPrice": 1899,
+      "description": "Graduated silhouettes lathe-turned from solid metal and hand-finished with an unlacquered warm antique brass patina that deepens gracefully across seasons.",
+      "images": [
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "18% 60%",
+      "stock": 16,
+      "rating": 4.8,
+      "reviewCount": 25,
+      "specifications": [
+        {
+          "label": "Heights",
+          "value": "18 cm, 23 cm, 28 cm",
+          "_id": "6b2e7d5b0130cb28522bb288"
+        },
+        {
+          "label": "Material",
+          "value": "Solid cast metal, felted base",
+          "_id": "6b2e7d5b0130cb28522bb289"
+        },
+        {
+          "label": "Fit",
+          "value": "Standard 2.2 cm taper candles",
+          "_id": "6b2e7d5b0130cb28522bb28a"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "him",
+        "her"
+      ],
+      "createdAt": "2026-10-11T12:00:00Z"
+    },
+    {
+      "id": "prod-18",
+      "name": "Matte Ceramic Alpine Village House",
+      "slug": "matte-ceramic-alpine-village-house",
+      "category": "home-decorations",
+      "categoryName": "Home Decorations",
+      "price": 1499,
+      "discountPrice": 1199,
+      "description": "Unadorned bisque-fired porcelain cottage with cut-out arched windows. Drop a battery tealight inside to turn your sideboard into a quiet winter village glow.",
+      "images": [
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "35% 70%",
+      "stock": 32,
+      "rating": 4.7,
+      "reviewCount": 28,
+      "specifications": [
+        {
+          "label": "Dimensions",
+          "value": "16 cm × 10 cm × 9 cm",
+          "_id": "6b2e7d5b0130cb28522bb28b"
+        },
+        {
+          "label": "Material",
+          "value": "Unglazed matte porcelain",
+          "_id": "6b2e7d5b0130cb28522bb28c"
+        },
+        {
+          "label": "Includes",
+          "value": "1 warm LED tealight",
+          "_id": "6b2e7d5b0130cb28522bb28d"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "kids",
+        "her"
+      ],
+      "createdAt": "2026-10-16T12:00:00Z"
+    },
+    {
+      "id": "prod-19",
+      "name": "Pre-Dressed Fireplace Mantel Garland (2.4m)",
+      "slug": "fireplace-mantel-garland-24m",
+      "category": "home-decorations",
+      "categoryName": "Home Decorations",
+      "price": 3299,
+      "discountPrice": 2699,
+      "description": "Lush cedar, juniper berry, and real dried pinecone garland woven onto a flexible wire spine ready to drape across dining tables, doorframes, or staircase banisters.",
+      "images": [
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "60% 45%",
+      "stock": 15,
+      "rating": 4.8,
+      "reviewCount": 35,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "2.4 meters",
+          "_id": "6b2e7d5b0130cb28522bb28e"
+        },
+        {
+          "label": "Materials",
+          "value": "Lifelike PE cedar, natural pinecones",
+          "_id": "6b2e7d5b0130cb28522bb28f"
+        },
+        {
+          "label": "Care",
+          "value": "Dust lightly; store flat in box",
+          "_id": "6b2e7d5b0130cb28522bb290"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "premium"
+      ],
+      "createdAt": "2026-10-20T12:00:00Z"
+    },
+    {
+      "id": "prod-20",
+      "name": "Forest Linen Embroidered Table Runner",
+      "slug": "forest-linen-embroidered-table-runner",
+      "category": "home-decorations",
+      "categoryName": "Home Decorations",
+      "price": 1799,
+      "discountPrice": 1449,
+      "description": "Heavyweight Belgian-style washed linen runner edged with understated champagne gold botanical stitchwork. Generously sized for six- to eight-seater dining tables.",
+      "images": [
+        "/src/assets/images/category_ornaments_1798204106172.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "50% 80%",
+      "stock": 27,
+      "rating": 4.7,
+      "reviewCount": 22,
+      "specifications": [
+        {
+          "label": "Dimensions",
+          "value": "35 cm × 240 cm",
+          "_id": "6b2e7d5b0130cb28522bb291"
+        },
+        {
+          "label": "Fabric",
+          "value": "100% stonewashed cotton-linen",
+          "_id": "6b2e7d5b0130cb28522bb292"
+        },
+        {
+          "label": "Wash Care",
+          "value": "Cold gentle machine wash",
+          "_id": "6b2e7d5b0130cb28522bb293"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her"
+      ],
+      "createdAt": "2026-10-24T12:00:00Z"
+    },
+    {
+      "id": "prod-21",
+      "name": "The Winter Hearth Luxury Gift Hamper",
+      "slug": "winter-hearth-luxury-gift-hamper",
+      "category": "gifts",
+      "categoryName": "Gifts",
+      "price": 4499,
+      "discountPrice": 3799,
+      "description": "Presented in our signature forest green keepsake box with wax seal and fresh fir sprig. Holds a cedarwood soy candle, Kashmiri saffron tea, artisan spiced cookies, and two brass taper holders.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "30% 55%",
+      "stock": 19,
+      "rating": 5,
+      "reviewCount": 48,
+      "specifications": [
+        {
+          "label": "Box Size",
+          "value": "38 cm × 28 cm × 14 cm",
+          "_id": "6b2e7d5b0130cb28522bb294"
+        },
+        {
+          "label": "Contents",
+          "value": "4 curated festive essentials + card",
+          "_id": "6b2e7d5b0130cb28522bb295"
+        },
+        {
+          "label": "Shelf Life",
+          "value": "Food items 4 months from dispatch",
+          "_id": "6b2e7d5b0130cb28522bb296"
+        }
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "giftTags": [
+        "him",
+        "her",
+        "premium"
+      ],
+      "createdAt": "2026-10-06T13:00:00Z"
+    },
+    {
+      "id": "prod-22",
+      "name": "Mulled Spice & Cedarwood Candle Trio",
+      "slug": "mulled-spice-cedarwood-candle-trio",
+      "category": "gifts",
+      "categoryName": "Gifts",
+      "price": 1999,
+      "discountPrice": 1599,
+      "description": "Three hand-poured soy wax votives blending orange peel, cinnamon bark, smoked pine resin, and Himalayan cedarwood inside reusable amber apothecary tumblers.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+        "/src/assets/images/category_lights_1798204106991.jpg"
+      ],
+      "imageFocus": "48% 52%",
+      "stock": 38,
+      "rating": 4.8,
+      "reviewCount": 39,
+      "specifications": [
+        {
+          "label": "Burn Time",
+          "value": "30 hours per candle (90 hrs total)",
+          "_id": "6b2e7d5b0130cb28522bb297"
+        },
+        {
+          "label": "Wax",
+          "value": "100% pure soy & cotton braided wicks",
+          "_id": "6b2e7d5b0130cb28522bb298"
+        },
+        {
+          "label": "Notes",
+          "value": "Clove, sweet orange, cedarwood, fir",
+          "_id": "6b2e7d5b0130cb28522bb299"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her",
+        "him"
+      ],
+      "createdAt": "2026-10-13T13:00:00Z"
+    },
+    {
+      "id": "prod-23",
+      "name": "Hand-Poured Kashmiri Saffron Tea Tin",
+      "slug": "kashmiri-saffron-tea-tin",
+      "category": "gifts",
+      "categoryName": "Gifts",
+      "price": 899,
+      "discountPrice": 749,
+      "description": "Small-batch whole-leaf Darjeeling blended with warm crushed cardamom, Ceylon cinnamon, dried rose petals, and saffron threads in an embossed forest-green caddy.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg"
+      ],
+      "imageFocus": "14% 58%",
+      "stock": 60,
+      "rating": 4.9,
+      "reviewCount": 53,
+      "specifications": [
+        {
+          "label": "Net Weight",
+          "value": "120 g loose leaf (approx. 50 cups)",
+          "_id": "6b2e7d5b0130cb28522bb29a"
+        },
+        {
+          "label": "Container",
+          "value": "Double-lid airtight metal tin",
+          "_id": "6b2e7d5b0130cb28522bb29b"
+        },
+        {
+          "label": "Origin",
+          "value": "Blended in Kolkata, India",
+          "_id": "6b2e7d5b0130cb28522bb29c"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "him",
+        "her",
+        "under-1000"
+      ],
+      "createdAt": "2026-10-17T13:00:00Z"
+    },
+    {
+      "id": "prod-24",
+      "name": "Merino Wool Herringbone Throw Blanket",
+      "slug": "merino-wool-herringbone-throw",
+      "category": "gifts",
+      "categoryName": "Gifts",
+      "price": 3999,
+      "discountPrice": 3299,
+      "description": "Generously draped pure wool throw woven in a warm oat-and-cream herringbone pattern with hand-knotted fringe. Ideal for fireside evenings and effortless winter gifting.",
+      "images": [
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg",
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg"
+      ],
+      "imageFocus": "25% 75%",
+      "stock": 12,
+      "rating": 4.9,
+      "reviewCount": 26,
+      "specifications": [
+        {
+          "label": "Dimensions",
+          "value": "140 cm × 200 cm",
+          "_id": "6b2e7d5b0130cb28522bb29d"
+        },
+        {
+          "label": "Composition",
+          "value": "100% Australian merino blend",
+          "_id": "6b2e7d5b0130cb28522bb29e"
+        },
+        {
+          "label": "Care",
+          "value": "Dry clean recommended",
+          "_id": "6b2e7d5b0130cb28522bb29f"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "him",
+        "her",
+        "premium"
+      ],
+      "createdAt": "2026-10-21T13:00:00Z"
+    },
+    {
+      "id": "prod-25",
+      "name": "Brass Wax Seal & Cotton Ribbon Gift Kit",
+      "slug": "brass-wax-seal-ribbon-gift-kit",
+      "category": "gifts",
+      "categoryName": "Gifts",
+      "price": 499,
+      "discountPrice": 449,
+      "description": "A tactile stocking stuffer featuring an engraved pine-tree brass stamp with turned walnut handle, two burgundy sealing wax sticks, and 3 meters of raw cream cotton ribbon.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg"
+      ],
+      "imageFocus": "30% 60%",
+      "stock": 74,
+      "rating": 4.8,
+      "reviewCount": 61,
+      "specifications": [
+        {
+          "label": "Seal Diameter",
+          "value": "25 mm solid brass",
+          "_id": "6b2e7d5b0130cb28522bb2a0"
+        },
+        {
+          "label": "Wax Sticks",
+          "value": "2 crimson red sticks (~24 seals)",
+          "_id": "6b2e7d5b0130cb28522bb2a1"
+        },
+        {
+          "label": "Gift Box",
+          "value": "Kraft tuck box ready for gifting",
+          "_id": "6b2e7d5b0130cb28522bb2a2"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her",
+        "him",
+        "under-500",
+        "under-1000"
+      ],
+      "createdAt": "2026-10-26T13:00:00Z"
+    },
+    {
+      "id": "prod-26",
+      "name": "Heritage Porcelain Father Christmas Figurine",
+      "slug": "heritage-porcelain-santa-figurine",
+      "category": "santa-collection",
+      "categoryName": "Santa Collection",
+      "price": 3499,
+      "discountPrice": 2899,
+      "description": "Finely sculpted matte porcelain Father Christmas dressed in an oxblood-crimson cloak detailed with raised gold filigree, carrying a toy sack and holly-topped walking staff.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg"
+      ],
+      "imageFocus": "76% 52%",
+      "stock": 9,
+      "rating": 4.9,
+      "reviewCount": 34,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "30 cm (12 in)",
+          "_id": "6b2e7d5b0130cb28522bb2a3"
+        },
+        {
+          "label": "Material",
+          "value": "Hand-painted matte bisque porcelain",
+          "_id": "6b2e7d5b0130cb28522bb2a4"
+        },
+        {
+          "label": "Packaging",
+          "value": "Foam-cradled archival box",
+          "_id": "6b2e7d5b0130cb28522bb2a5"
+        }
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "giftTags": [
+        "kids",
+        "premium"
+      ],
+      "createdAt": "2026-10-07T14:00:00Z"
+    },
+    {
+      "id": "prod-27",
+      "name": "Embroidered Velvet Santa Stocking (Crimson)",
+      "slug": "embroidered-velvet-santa-stocking",
+      "category": "santa-collection",
+      "categoryName": "Santa Collection",
+      "price": 1199,
+      "discountPrice": 949,
+      "description": "Plush cotton velvet stocking lined with soft cream satin, finished with a wide linen cuff and antique gold thread embroidery designed to hang proudly from mantels year after year.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+        "/src/assets/images/category_home_decor_1798204107609.jpg"
+      ],
+      "imageFocus": "88% 55%",
+      "stock": 41,
+      "rating": 4.8,
+      "reviewCount": 46,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "50 cm",
+          "_id": "6b2e7d5b0130cb28522bb2a6"
+        },
+        {
+          "label": "Outer Fabric",
+          "value": "Heavyweight cotton velvet",
+          "_id": "6b2e7d5b0130cb28522bb2a7"
+        },
+        {
+          "label": "Lining",
+          "value": "Ivory quilted cotton",
+          "_id": "6b2e7d5b0130cb28522bb2a8"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "kids",
+        "under-1000"
+      ],
+      "createdAt": "2026-10-14T14:00:00Z"
+    },
+    {
+      "id": "prod-28",
+      "name": "Hand-Stitched Santa Toy Sack in Natural Linen",
+      "slug": "hand-stitched-santa-toy-sack",
+      "category": "santa-collection",
+      "categoryName": "Santa Collection",
+      "price": 1699,
+      "discountPrice": 1399,
+      "description": "Generous heirloom gift sack sewn from unbleached heavyweight flax linen with braided crimson cotton drawstrings and festive typography print inspired by North Pole postmarks.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg"
+      ],
+      "imageFocus": "55% 65%",
+      "stock": 23,
+      "rating": 4.7,
+      "reviewCount": 19,
+      "specifications": [
+        {
+          "label": "Dimensions",
+          "value": "55 cm × 75 cm",
+          "_id": "6b2e7d5b0130cb28522bb2a9"
+        },
+        {
+          "label": "Capacity",
+          "value": "Holds up to 10 kg of wrapped toys",
+          "_id": "6b2e7d5b0130cb28522bb2aa"
+        },
+        {
+          "label": "Material",
+          "value": "100% heavy flax linen",
+          "_id": "6b2e7d5b0130cb28522bb2ab"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "kids"
+      ],
+      "createdAt": "2026-10-23T14:00:00Z"
+    },
+    {
+      "id": "prod-29",
+      "name": "Wooden Heirloom Nutcracker Soldier (14 in)",
+      "slug": "wooden-heirloom-nutcracker-soldier",
+      "category": "santa-collection",
+      "categoryName": "Santa Collection",
+      "price": 2299,
+      "discountPrice": 1899,
+      "description": "Classic turned-wood tabletop nutcracker painted in forest green, deep red, and gold trim with working rear lever action. An unmistakable seasonal centerpiece for children and collectors.",
+      "images": [
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg",
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg"
+      ],
+      "imageFocus": "80% 42%",
+      "stock": 2,
+      "rating": 4.8,
+      "reviewCount": 30,
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "35 cm (14 in)",
+          "_id": "6b2e7d5b0130cb28522bb2ac"
+        },
+        {
+          "label": "Material",
+          "value": "Solid pine & faux shearling beard",
+          "_id": "6b2e7d5b0130cb28522bb2ad"
+        },
+        {
+          "label": "Base",
+          "value": "Weighted circular pedestal",
+          "_id": "6b2e7d5b0130cb28522bb2ae"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "kids",
+        "him"
+      ],
+      "createdAt": "2026-10-27T14:00:00Z"
+    },
+    {
+      "id": "prod-30",
+      "name": "Woven Dark Brass Tree Collar Basket",
+      "slug": "woven-dark-brass-tree-collar",
+      "category": "festive-accessories",
+      "categoryName": "Festive Accessories",
+      "price": 3299,
+      "discountPrice": 2799,
+      "description": "Replace clumsy fabric skirts with this structured tapered collar hand-woven in dark antique-finished brass wire. Fits 6 ft to 8 ft tree stands effortlessly and snaps together in seconds.",
+      "images": [
+        "/src/assets/images/category_christmas_tree_1798204104843.jpg"
+      ],
+      "imageFocus": "50% 82%",
+      "stock": 13,
+      "rating": 4.9,
+      "reviewCount": 37,
+      "specifications": [
+        {
+          "label": "Bottom Diameter",
+          "value": "68 cm",
+          "_id": "6b2e7d5b0130cb28522bb2af"
+        },
+        {
+          "label": "Top Diameter",
+          "value": "50 cm",
+          "_id": "6b2e7d5b0130cb28522bb2b0"
+        },
+        {
+          "label": "Height",
+          "value": "26 cm",
+          "_id": "6b2e7d5b0130cb28522bb2b1"
+        },
+        {
+          "label": "Storage",
+          "value": "Separates into 4 nesting panels",
+          "_id": "6b2e7d5b0130cb28522bb2b2"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "premium"
+      ],
+      "createdAt": "2026-10-08T15:00:00Z"
+    },
+    {
+      "id": "prod-31",
+      "name": "Botanical Kraft & Forest Gift Wrap Set",
+      "slug": "botanical-kraft-forest-gift-wrap-set",
+      "category": "festive-accessories",
+      "categoryName": "Festive Accessories",
+      "price": 449,
+      "discountPrice": 349,
+      "description": "Six oversized uncoated matte sheets printed with pine needles and classic crimson checks, paired with 12 die-cut cardstock gift tags and braided twine.",
+      "images": [
+        "/src/assets/images/category_gifts_santa_1798204108022.jpg"
+      ],
+      "imageFocus": "18% 45%",
+      "stock": 92,
+      "rating": 4.7,
+      "reviewCount": 74,
+      "specifications": [
+        {
+          "label": "Sheet Size",
+          "value": "70 cm × 100 cm (6 folded sheets)",
+          "_id": "6b2e7d5b0130cb28522bb2b3"
+        },
+        {
+          "label": "Paper Weight",
+          "value": "120 gsm FSC-certified matte stock",
+          "_id": "6b2e7d5b0130cb28522bb2b4"
+        },
+        {
+          "label": "Extras",
+          "value": "12 blank tags + 10m cotton twine",
+          "_id": "6b2e7d5b0130cb28522bb2b5"
+        }
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "giftTags": [
+        "under-500",
+        "under-1000"
+      ],
+      "createdAt": "2026-10-12T15:00:00Z"
+    },
+    {
+      "id": "prod-32",
+      "name": "Velvet Wired Tree Ribbon Spool (10m)",
+      "slug": "velvet-wired-tree-ribbon-spool",
+      "category": "festive-accessories",
+      "categoryName": "Festive Accessories",
+      "price": 699,
+      "discountPrice": 549,
+      "description": "Lush 38mm single-faced crimson velvet ribbon with discreet flexible wired edges so every bow holds its sculpted silhouette on wreaths, banisters, and tree tips.",
+      "images": [
+        "/src/assets/images/category_home_decor_1798204107609.jpg",
+        "/src/assets/images/category_ornaments_1798204106172.jpg"
+      ],
+      "imageFocus": "50% 15%",
+      "stock": 48,
+      "rating": 4.8,
+      "reviewCount": 29,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "10 meters per wooden spool",
+          "_id": "6b2e7d5b0130cb28522bb2b6"
+        },
+        {
+          "label": "Width",
+          "value": "38 mm",
+          "_id": "6b2e7d5b0130cb28522bb2b7"
+        },
+        {
+          "label": "Shade",
+          "value": "Deep Oxblood Crimson",
+          "_id": "6b2e7d5b0130cb28522bb2b8"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "her",
+        "under-1000"
+      ],
+      "createdAt": "2026-10-18T15:00:00Z"
+    },
+    {
+      "id": "prod-33",
+      "name": "Dried Orange & Cinnamon Garland (1.8m)",
+      "slug": "dried-orange-cinnamon-garland",
+      "category": "festive-accessories",
+      "categoryName": "Festive Accessories",
+      "price": 849,
+      "discountPrice": 699,
+      "description": "Whole dehydrated blood orange slices, fragrant Ceylon cinnamon quills, and wooden bead spacers strung along natural jute twine for warm organic tree draping.",
+      "images": [
+        "/src/assets/images/hero_christmas_living_1798204101729.jpg"
+      ],
+      "imageFocus": "82% 58%",
+      "stock": 35,
+      "rating": 4.7,
+      "reviewCount": 21,
+      "specifications": [
+        {
+          "label": "Length",
+          "value": "1.8 meters",
+          "_id": "6b2e7d5b0130cb28522bb2b9"
+        },
+        {
+          "label": "Aroma",
+          "value": "Natural subtle citrus & spice",
+          "_id": "6b2e7d5b0130cb28522bb2ba"
+        },
+        {
+          "label": "Hanging",
+          "value": "Twine tie loops on both ends",
+          "_id": "6b2e7d5b0130cb28522bb2bb"
+        }
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "giftTags": [
+        "under-1000"
+      ],
+      "createdAt": "2026-10-29T15:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-01",
+      "productId": "prod-01",
+      "userName": "Ananya Deshmukh",
+      "location": "Mumbai",
+      "rating": 5,
+      "title": "Finally looks like a real fir",
+      "comment": "Sample review: Assembly took twelve minutes straight out of the box. The molded outer tips look indistinguishable from a fresh Nordmann fir under warm lights.",
+      "isSample": true,
+      "createdAt": "2026-11-12T10:00:00Z"
+    },
+    {
+      "id": "rev-02",
+      "productId": "prod-06",
+      "userName": "Rohan Malhotra",
+      "location": "New Delhi",
+      "rating": 5,
+      "title": "Packed like museum pieces",
+      "comment": "Sample review: Every fluted bauble arrived wrapped safely inside the linen compartment box. The velvet ribbons immediately elevated our living room tree.",
+      "isSample": true,
+      "createdAt": "2026-11-18T14:20:00Z"
+    },
+    {
+      "id": "rev-03",
+      "productId": "prod-16",
+      "userName": "Meera Nair",
+      "location": "Bengaluru",
+      "rating": 5,
+      "title": "Warm welcome on our front door",
+      "comment": "Sample review: The deep crimson velvet bow hangs beautifully and the cedar fullness feels thoughtfully balanced without looking plastic.",
+      "isSample": true,
+      "createdAt": "2026-11-24T09:15:00Z"
+    },
+    {
+      "id": "rev-04",
+      "productId": "prod-21",
+      "userName": "Kabir Chatterjee",
+      "location": "Kolkata",
+      "rating": 5,
+      "title": "Unforgettable family gift box",
+      "comment": "Sample review: Ordered two hampers for family in Pune. The wax seal detail and forest green packaging made gifting genuinely effortless.",
+      "isSample": true,
+      "createdAt": "2026-12-02T16:40:00Z"
+    },
+    {
+      "id": "rev-05",
+      "productId": "prod-11",
+      "userName": "Priya Menon",
+      "location": "Kochi",
+      "rating": 5,
+      "title": "Softest warm amber glow",
+      "comment": "Sample review: None of that harsh blue LED tint. These copper micro-LEDs turn our bookshelf and veranda into the coziest corner at dusk.",
+      "isSample": true,
+      "createdAt": "2026-12-05T18:10:00Z"
+    },
+    {
+      "id": "rev-06",
+      "productId": "prod-26",
+      "userName": "Siddharth Rao",
+      "location": "Hyderabad",
+      "rating": 5,
+      "title": "Heirloom mantelpiece centerpiece",
+      "comment": "Sample review: The matte porcelain texture and fine gold detailing look much pricier than what we paid. Carefully boxed for yearly storage.",
+      "isSample": true,
+      "createdAt": "2026-12-08T11:30:00Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1005",
+      "orderNumber": "SC-2026-1005",
+      "customerName": "Priya Menon",
+      "customerEmail": "priya.m@example.com",
+      "customerPhone": "9895044556",
+      "shippingAddress": {
+        "line1": "19 Panampilly Nagar",
+        "city": "Kochi",
+        "state": "Kerala",
+        "pincode": "682036"
+      },
+      "deliveryMethod": "standard",
+      "items": [
+        {
+          "productId": "prod-02",
+          "name": "Alpine Spruce Pre-Lit Slim Tree (6 ft)",
+          "image": "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+          "price": 9899,
+          "quantity": 1,
+          "_id": "6b2e7d5b0130cb28522bb2d1"
+        },
+        {
+          "productId": "prod-23",
+          "name": "Hand-Poured Kashmiri Saffron Tea Tin",
+          "image": "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+          "price": 749,
+          "quantity": 2,
+          "_id": "6b2e7d5b0130cb28522bb2d2"
+        }
+      ],
+      "subtotal": 11397,
+      "couponCode": "WELCOME10",
+      "discount": 1000,
+      "deliveryCharge": 0,
+      "total": 10397,
+      "paymentMethod": "razorpay",
+      "paymentMode": "test",
+      "paymentStatus": "paid",
+      "paymentReference": "TEST-PAY-1005",
+      "status": "Out for delivery",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Order placed",
+          "timestamp": "2026-12-22T08:00:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2d3"
+        },
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "timestamp": "2026-12-22T08:03:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2d4"
+        },
+        {
+          "status": "Shipped",
+          "note": "Arrived in Kochi hub",
+          "timestamp": "2026-12-23T19:00:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2d5"
+        },
+        {
+          "status": "Out for delivery",
+          "note": "With local delivery partner",
+          "timestamp": "2026-12-24T09:30:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2d6"
+        }
+      ],
+      "createdAt": "2026-12-22T08:00:00Z"
+    },
+    {
+      "id": "ord-1004",
+      "orderNumber": "SC-2026-1004",
+      "customerName": "Kabir Chatterjee",
+      "customerEmail": "kabir.c@example.com",
+      "customerPhone": "9830011223",
+      "shippingAddress": {
+        "line1": "8 Park Street Mansion",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700016"
+      },
+      "deliveryMethod": "express",
+      "items": [
+        {
+          "productId": "prod-30",
+          "name": "Woven Dark Brass Tree Collar Basket",
+          "image": "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+          "price": 2799,
+          "quantity": 1,
+          "_id": "6b2e7d5b0130cb28522bb2cd"
+        },
+        {
+          "productId": "prod-12",
+          "name": "Brushed Brass Star String Lights (3m)",
+          "image": "/src/assets/images/category_lights_1798204106991.jpg",
+          "price": 1499,
+          "quantity": 2,
+          "_id": "6b2e7d5b0130cb28522bb2ce"
+        }
+      ],
+      "subtotal": 5797,
+      "discount": 0,
+      "deliveryCharge": 0,
+      "total": 5797,
+      "paymentMethod": "razorpay",
+      "paymentMode": "test",
+      "paymentStatus": "paid",
+      "paymentReference": "TEST-PAY-1004",
+      "status": "Confirmed",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Order received",
+          "timestamp": "2026-12-20T09:05:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2cf"
+        },
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "timestamp": "2026-12-20T09:07:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2d0"
+        }
+      ],
+      "createdAt": "2026-12-20T09:05:00Z"
+    },
+    {
+      "id": "ord-1003",
+      "orderNumber": "SC-2026-1003",
+      "customerName": "Meera Nair",
+      "customerEmail": "meera.n@example.com",
+      "customerPhone": "9845566778",
+      "shippingAddress": {
+        "line1": "27 Indiranagar 12th Main",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560038"
+      },
+      "deliveryMethod": "standard",
+      "items": [
+        {
+          "productId": "prod-16",
+          "name": "Cedar Wreath with Crimson Velvet Bow (24 in)",
+          "image": "/src/assets/images/category_home_decor_1798204107609.jpg",
+          "price": 2399,
+          "quantity": 1,
+          "_id": "6b2e7d5b0130cb28522bb2c8"
+        },
+        {
+          "productId": "prod-11",
+          "name": "Warm Champagne Copper Micro-LEDs (20m)",
+          "image": "/src/assets/images/category_lights_1798204106991.jpg",
+          "price": 999,
+          "quantity": 2,
+          "_id": "6b2e7d5b0130cb28522bb2c9"
+        }
+      ],
+      "subtotal": 4397,
+      "couponCode": "SANTA500",
+      "discount": 500,
+      "deliveryCharge": 0,
+      "total": 3897,
+      "paymentMethod": "cod",
+      "paymentMode": "cod",
+      "paymentStatus": "pending",
+      "status": "Processing",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Order received (COD)",
+          "timestamp": "2026-12-15T14:00:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2ca"
+        },
+        {
+          "status": "Confirmed",
+          "note": "Verified by dispatch desk",
+          "timestamp": "2026-12-15T16:10:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2cb"
+        },
+        {
+          "status": "Processing",
+          "note": "Preparing parcel",
+          "timestamp": "2026-12-16T10:30:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2cc"
+        }
+      ],
+      "createdAt": "2026-12-15T14:00:00Z"
+    },
+    {
+      "id": "ord-1002",
+      "orderNumber": "SC-2026-1002",
+      "customerName": "Rohan Malhotra",
+      "customerEmail": "rohan.m@example.com",
+      "customerPhone": "9811223344",
+      "shippingAddress": {
+        "line1": "B-42 Defence Colony",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "pincode": "110024"
+      },
+      "deliveryMethod": "gift-wrap",
+      "items": [
+        {
+          "productId": "prod-21",
+          "name": "The Winter Hearth Luxury Gift Hamper",
+          "image": "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+          "price": 3799,
+          "quantity": 2,
+          "_id": "6b2e7d5b0130cb28522bb2c2"
+        },
+        {
+          "productId": "prod-26",
+          "name": "Heritage Porcelain Father Christmas Figurine",
+          "image": "/src/assets/images/category_gifts_santa_1798204108022.jpg",
+          "price": 2899,
+          "quantity": 1,
+          "_id": "6b2e7d5b0130cb28522bb2c3"
+        }
+      ],
+      "subtotal": 10497,
+      "discount": 0,
+      "deliveryCharge": 199,
+      "total": 10696,
+      "paymentMethod": "razorpay",
+      "paymentMode": "test",
+      "paymentStatus": "paid",
+      "paymentReference": "TEST-PAY-1002",
+      "status": "Shipped",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Order placed",
+          "timestamp": "2026-12-10T11:20:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2c4"
+        },
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "timestamp": "2026-12-10T11:22:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2c5"
+        },
+        {
+          "status": "Processing",
+          "note": "Hand gift-wrapped with wax seal",
+          "timestamp": "2026-12-11T09:00:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2c6"
+        },
+        {
+          "status": "Shipped",
+          "note": "Dispatched from Mumbai studio",
+          "timestamp": "2026-12-12T17:45:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2c7"
+        }
+      ],
+      "createdAt": "2026-12-10T11:20:00Z"
+    },
+    {
+      "id": "ord-1001",
+      "orderNumber": "SC-2026-1001",
+      "customerName": "Ananya Deshmukh",
+      "customerEmail": "ananya.d@example.com",
+      "customerPhone": "9820112233",
+      "shippingAddress": {
+        "line1": "14 Sea View Residency, Bandra West",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400050"
+      },
+      "deliveryMethod": "express",
+      "items": [
+        {
+          "productId": "prod-01",
+          "name": "Royal Nordmann Fir Tree (7 ft)",
+          "image": "/src/assets/images/category_christmas_tree_1798204104843.jpg",
+          "price": 12499,
+          "quantity": 1,
+          "_id": "6b2e7d5b0130cb28522bb2bc"
+        },
+        {
+          "productId": "prod-06",
+          "name": "Heirloom Fluted Glass Bauble Set (12 pcs)",
+          "image": "/src/assets/images/category_ornaments_1798204106172.jpg",
+          "price": 1799,
+          "quantity": 2,
+          "_id": "6b2e7d5b0130cb28522bb2bd"
+        }
+      ],
+      "subtotal": 16097,
+      "couponCode": "FESTIVE15",
+      "discount": 2415,
+      "deliveryCharge": 0,
+      "total": 13682,
+      "paymentMethod": "razorpay",
+      "paymentMode": "test",
+      "paymentStatus": "paid",
+      "paymentReference": "TEST-PAY-1001",
+      "status": "Delivered",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Order received",
+          "timestamp": "2026-11-28T10:00:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2be"
+        },
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "timestamp": "2026-11-28T10:02:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2bf"
+        },
+        {
+          "status": "Shipped",
+          "note": "Dispatched via BlueDart",
+          "timestamp": "2026-11-29T15:30:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2c0"
+        },
+        {
+          "status": "Delivered",
+          "note": "Delivered to recipient",
+          "timestamp": "2026-12-02T14:15:00Z",
+          "_id": "6b2e7d5b0130cb28522bb2c1"
+        }
+      ],
+      "createdAt": "2026-11-28T10:00:00Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-01",
+      "code": "FESTIVE15",
+      "description": "15% off orders above ₹2,500 across the entire Christmas catalogue.",
+      "discountType": "percent",
+      "discountValue": 15,
+      "minOrderValue": 2500,
+      "maxDiscount": 2500,
+      "validUntil": "2026-12-31",
+      "active": true,
+      "usageCount": 38
+    },
+    {
+      "id": "cpn-02",
+      "code": "SANTA500",
+      "description": "Flat ₹500 off orders above ₹3,500 including trees and hampers.",
+      "discountType": "flat",
+      "discountValue": 500,
+      "minOrderValue": 3500,
+      "validUntil": "2026-12-26",
+      "active": true,
+      "usageCount": 21
+    },
+    {
+      "id": "cpn-03",
+      "code": "WELCOME10",
+      "description": "10% welcome saving for first-time holiday shoppers (min ₹999).",
+      "discountType": "percent",
+      "discountValue": 10,
+      "minOrderValue": 999,
+      "maxDiscount": 1000,
+      "validUntil": "2027-01-15",
+      "active": true,
+      "usageCount": 54
+    },
+    {
+      "id": "cpn-04",
+      "code": "GIFTS20",
+      "description": "20% off curated gift hampers and ornaments above ₹4,999.",
+      "discountType": "percent",
+      "discountValue": 20,
+      "minOrderValue": 4999,
+      "maxDiscount": 3000,
+      "validUntil": "2026-12-28",
+      "active": true,
+      "usageCount": 12
+    }
+  ],
+  "newsletter": []
+}

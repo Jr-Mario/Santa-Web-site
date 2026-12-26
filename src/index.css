@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #0F4C33;
+  --color-forest-dark: #093322;
+  --color-forest-light: #1A6947;
+  --color-crimson: #B91C22;
+  --color-crimson-dark: #911318;
+  --color-gold: #E0B34E;
+  --color-gold-dark: #B88A2E;
+  --color-cream: #FFFDF8;
+  --color-cream-dark: #F4EFE4;
+  --color-charcoal: #252525;
+  --color-muted: #5f5b52;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0A291D;
+    color: #FBF7EE;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0A291D;
+    background-image:
+      radial-gradient(circle at 10% 8%, rgba(185, 28, 34, 0.16) 0%, transparent 38%),
+      radial-gradient(circle at 92% 28%, rgba(224, 179, 78, 0.1) 0%, transparent 34%),
+      radial-gradient(circle at 18% 72%, rgba(224, 179, 78, 0.08) 0%, transparent 38%),
+      radial-gradient(circle at 86% 86%, rgba(185, 28, 34, 0.18) 0%, transparent 40%);
+    background-attachment: fixed;
+    color: #FBF7EE;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #E0B34E;
+  }
+
+  select option {
+    background-color: #0D2E21;
+    color: #FBF7EE;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.transition-smooth {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-duration: 180ms;
+}
+
+/* Festive subtle compositor-only animations */
+@keyframes heroSlowZoom {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+@keyframes bulbTwinkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.42; transform: scale(0.88); }
+}
+
+@keyframes bulbGlowSoft {
+  0%, 100% { opacity: 0.72; transform: scale(1); }
+  50% { opacity: 0.25; transform: scale(0.8); }
+}
+
+@keyframes heartPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.32); }
+  100% { transform: scale(1); }
+}
+
+@keyframes badgeBump {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+@keyframes ornamentDrop {
+  0% { transform: translateY(-10px) scale(0.6); opacity: 0; }
+  65% { transform: translateY(2px) scale(1.08); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes unwrapReveal {
+  0% { opacity: 0; transform: scale(0.94) translateY(6px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes goldSpark {
+  0% { opacity: 1; transform: translate(0, 0) scale(1) rotate(0deg); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.4) rotate(220deg); }
+}
+
+.animate-hero-zoom {
+  animation: heroSlowZoom 28s ease-in-out infinite;
+}
+
+.animate-bulb-a {
+  animation: bulbTwinkle 2.8s ease-in-out infinite;
+}
+
+.animate-bulb-b {
+  animation: bulbTwinkle 3.4s ease-in-out infinite 0.9s;
+}
+
+.animate-bulb-c {
+  animation: bulbTwinkle 2.4s ease-in-out infinite 1.6s;
+}
+
+.animate-bulb-halo {
+  animation: bulbGlowSoft 2.8s ease-in-out infinite;
+}
+
+.animate-heart-pop {
+  animation: heartPop 360ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-badge-bump {
+  animation: badgeBump 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-ornament-drop {
+  animation: ornamentDrop 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-unwrap {
+  animation: unwrapReveal 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.gold-spark {
+  animation: goldSpark 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Tactile festive sheen on primary buttons */
+.btn-festive {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-festive::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+  transform: translateX(-115%);
+  transition: transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.btn-festive:hover::after {
+  transform: translateX(115%);
+}
+
+/* Rich evergreen, crimson & gold velvet glow for dark holiday panels */
+.holiday-velvet-bg {
+  background-color: #0F4C33;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(224, 179, 78, 0.2) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(185, 28, 34, 0.34) 0%, transparent 48%),
+    linear-gradient(135deg, #093322 0%, #0F4C33 58%, #153E2E 100%);
+}
+
+/* Delicate 4px classic Christmas ribbon strip (crimson, gold, evergreen) */
+.festive-ribbon-edge {
+  height: 4px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    -45deg,
+    #B91C22 0px,
+    #B91C22 14px,
+    #E0B34E 14px,
+    #E0B34E 18px,
+    #0F4C33 18px,
+    #0F4C33 32px,
+    #E0B34E 32px,
+    #E0B34E 36px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

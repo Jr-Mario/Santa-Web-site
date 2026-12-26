@@ -1,0 +1,6 @@
+{
+  "name": "Santa's Catalogue",
+  "description": "A refined Christmas retail storefront featuring heirloom ornaments, lifelike evergreen trees, warm decorative lighting, festive home decor, and curated holiday gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
